@@ -1,6 +1,6 @@
-import matplotlib.pyplot as plt
-import numpy as np
-import streamlit as st
+streamlit
+numpy
+matplotlib
 
 # ==============================================================================
 # CONFIGURATION DE LA PAGE & THÈME CLAIR ÉLÉGANT
