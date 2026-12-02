@@ -1,6 +1,105 @@
-streamlit
-numpy
-matplotlib
+import matplotlib.pyplot as plt
+import numpy as np
+import streamlit as st
+
+# ==============================================================================
+# CONFIGURATION DE LA PAGE & THEME CLAIR ELEGANT
+# ==============================================================================
+st.set_page_config(
+    page_title="Spe Maths 1ere (AEFE) - Atelier Visuel & DS",
+    page_icon="📐",
+    layout="wide",
+)
+
+st.markdown(
+    """
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+    .stApp {
+        background-color: #FBF9F5;
+        color: #1B2432;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    h1, h2, h3 {
+        font-family: 'Fraunces', serif !important;
+        color: #162238 !important;
+    }
+
+    .hero-banner {
+        background: linear-gradient(135deg, #FFFFFF 0%, #F2EFE9 100%);
+        border: 1px solid #E2DBD0;
+        border-left: 5px solid #1E3A5F;
+        border-radius: 14px;
+        padding: 22px 26px;
+        margin-bottom: 20px;
+        box-shadow: 0 6px 20px rgba(22, 34, 56, 0.05);
+    }
+
+    .soft-card {
+        background-color: #FFFFFF;
+        border: 1px solid #E6E0D6;
+        border-radius: 12px;
+        padding: 18px 22px;
+        margin-bottom: 14px;
+        box-shadow: 0 3px 12px rgba(22, 34, 56, 0.04);
+    }
+
+    .tip-box {
+        background-color: #EEF4FA;
+        border-left: 4px solid #1E3A5F;
+        border-radius: 0 10px 10px 0;
+        padding: 12px 16px;
+        margin: 10px 0;
+        color: #162238;
+    }
+
+    .warn-box {
+        background-color: #FDF3EE;
+        border-left: 4px solid #C85A32;
+        border-radius: 0 10px 10px 0;
+        padding: 12px 16px;
+        margin: 10px 0;
+        color: #4A2213;
+    }
+
+    .redaction-box {
+        background-color: #F4F8F5;
+        border-left: 4px solid #2A6F54;
+        border-radius: 0 10px 10px 0;
+        padding: 14px 18px;
+        margin: 10px 0;
+        color: #153629;
+    }
+
+    .pill-tag {
+        display: inline-block;
+        background-color: #E8EEF5;
+        color: #1E3A5F;
+        font-weight: 600;
+        font-size: 0.78rem;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-right: 6px;
+        margin-bottom: 6px;
+    }
+
+    .stButton > button {
+        background-color: #1E3A5F !important;
+        color: #FFFFFF !important;
+        border: none !important;
+        border-radius: 8px !important;
+        font-weight: 600 !important;
+    }
+
+    .stButton > button:hover {
+        background-color: #142842 !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 # ==============================================================================
 # CONFIGURATION DE LA PAGE & THÈME CLAIR ÉLÉGANT
